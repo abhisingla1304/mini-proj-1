@@ -1,0 +1,72 @@
+/* Body Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Main Heading */
+h1 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+p {
+    color: #6c757d;
+    margin-bottom: 40px;
+}
+
+/* Card Styling */
+.card {
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Card Header */
+.card-header {
+    background-color: #f8f9fa;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+/* Price Text */
+.card-title {
+    font-size: 40px;
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+/* List Styling */
+.card ul li {
+    margin: 8px 0;
+    color: #333;
+}
+
+/* Button Styling */
+.btn {
+    padding: 10px;
+    font-weight: 500;
+    border-radius: 6px;
+}
+
+/* Outline button (Free plan) */
+.btn-outline-primary {
+    border: 1px solid #0d6efd;
+}
+
+/* Make Pro card slightly highlighted */
+.card:nth-child(2) {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Center Enterprise card spacing */
+.offset-md-3 {
+    margin-top: 20px;
+}
